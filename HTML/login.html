@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../CSS/register.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Login</h1>
+      <form action="" method="get">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          name="username"
+          id="username"
+          placeholder="กรอก Username"
+          required
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          placeholder="กรอกรหัสผ่าน"
+          required
+        />
+
+        <div class="button-group">
+          <button type="submit" value="Login">Login</button>
+          <button type="reset" value="Reset">Reset</button>
+        </div>
+      </form>
+
+      <div class="form-footer">
+        <p>ยังไม่มีบัญชี? <a href="register.html">ลงทะเบียน (Register)</a></p>
+        <a href="Home.html" class="back-link">← กลับหน้า Home</a>
+      </div>
+    </div>
+  </body>
+</html>

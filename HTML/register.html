@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="../CSS/register.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Register</h1>
+      <form action="" method="get" onsubmit="return CheckPassword()">
+        <label for="fullname">ชื่อ-นามสกุล</label>
+        <input
+          type="text"
+          name="fullname"
+          id="fullname"
+          placeholder="กรอกชื่อ-นามสกุล"
+          required
+        />
+
+        <label for="username">Username</label>
+        <input
+          type="text"
+          name="username"
+          id="username"
+          placeholder="กรอก Username"
+          required
+        />
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="birthdate">ว/ด/ป เกิด</label>
+            <input type="date" name="birthdate" id="birthdate" required />
+          </div>
+
+          <div class="form-group">
+            <label for="age">อายุ</label>
+            <input
+              type="number"
+              name="age"
+              id="age"
+              min="1"
+              max="120"
+              placeholder="อายุ"
+              required
+            />
+          </div>
+        </div>
+
+        <label for="studentId">รหัสประจำตัวนักศึกษา</label>
+        <input
+          type="text"
+          name="studentId"
+          id="studentId"
+          placeholder="กรอกรหัสประจำตัวนักศึกษา"
+          required
+        />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="example@email.com"
+          required
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          placeholder="กรอกรหัสผ่าน"
+          required
+        />
+
+        <label for="confirmpassword">Confirm Password</label>
+        <input
+          type="password"
+          name="confirmpassword"
+          id="confirmpassword"
+          placeholder="ยืนยันรหัสผ่านอีกครั้ง"
+          required
+        />
+
+        <div class="button-group">
+          <button type="submit" value="Submit">Submit</button>
+          <button type="reset" value="Reset">Reset</button>
+        </div>
+      </form>
+
+      <div class="form-footer">
+        <p>มีบัญชีอยู่แล้ว? <a href="login.html">เข้าสู่ระบบ (Login)</a></p>
+        <a href="Home.html" class="back-link">← กลับหน้า Home</a>
+      </div>
+    </div>
+
+    <script src="../JavaScript/register.js"></script>
+  </body>
+</html>
